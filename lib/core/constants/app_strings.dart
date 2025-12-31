@@ -1,9 +1,7 @@
 class AppStrings {
   /// -------- App Name -------- ///
   static const String appName = "PokerX";
-  /// -------- App Routes -------- ///
-  static const String splashRoute = "/";
-  static const String pokerRoute = "/poker";
+
   /// -------- Poker Screen -------- ///
   static const String userNameFirst = "GangsterX";
   static const String userNameFirstPrice = "799";
@@ -15,9 +13,8 @@ class AppStrings {
   static const String userNameForePrice = "566";
   static const String userNameFive = "LoraParis";
   static const String userNameFivePrice = "55";
-  static const String raise = "Raise";
-  static const String playerRaised = "Player raised amount: ";
-  /// -------- Bottom Action Widget -------- ///
-  static const String fold = "FOLD";
-  static const String call = "CALL";
+  static const String userNameSix = "LoraParisX";
+  static const String userNameSixPrice = "555";
+  static const String userNameSeven = "WickSharX";
+  static const String userNameSevenPrice = "444";
 }

@@ -1,19 +1,44 @@
-# Poker Table Demo – Flutter UI Task
+🃏 Poker Table Demo – Flutter UI Assignment
 
-**Flutter 3.38.1** and **GetX** state management.  
+🛠 Tech Stack
 
-##  Features Implemented
+Flutter: 3.38.1
 
-- Splash screen with auto-navigation
-- Centered poker table using full responsive layout
-- Player widgets placed around table using `Positioned`
-- Reusable components:
-    - `PlayerWidget`
-    - `BottomActions`
-    - `TableBackground`
-- Proper GetX architecture (Controller + View + Routes)
-- Clean constants (`AppStrings`, `AppImages`, `AppColors`)
-- Perfect asset scaling (no stretching, no cropping)
-- Professional project structure for production-level apps
+State Management & Navigation: GetX
+
+✨ Implemented Features
 
 
+Fully responsive poker table layout optimized for landscape orientation
+
+Rounded poker table UI with proper scaling across different screen sizes
+
+Player widgets positioned around the table using relative positioning
+
+Reusable and modular UI components:
+
+PlayerWidget – player avatar with attached name and balance panel
+
+Centralized constants for better maintainability:
+
+AppStrings
+
+AppImages
+
+AppColors
+
+Consistent appearance on all devices
+
+📁 Project Structure Highlights
+
+Clear separation between UI, controllers, and constants
+
+Reusable widgets to avoid UI duplication
+
+🎯 Objective
+
+The goal of this assignment was to accurately reproduce the provided poker table UI while ensuring:
+
+Device-independent responsiveness
+
+Clean, readable, and reusable code
